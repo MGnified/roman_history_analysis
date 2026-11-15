@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+.vscode/
+
+# Local data
+data/
+*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets & OS
+.env
+Thumbs.db
+.DS_Store
