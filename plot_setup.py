@@ -3,18 +3,18 @@ from cycler import cycler
 
 
 def setup_plot_style():
-    """Sets up a global dark theme and custom colour palette"""
+    """Sets up a global theme and custom colour palette"""
     # defining custom colour palette
     colors = [
-        "#BE524B",  # Muted Red
-        "#C07242",  # Burnt Orange (new)
-        "#C19138",  # Ochre Gold
-        "#7D9545",  # Olive Green (new)
-        "#4F9768",  # Sage Green
-        "#3E969B",  # Muted Teal (new)
         "#447ACB",  # Cerulean Blue
-        "#636BC4",  # Slate Indigo (new)
         "#865DBB",  # Muted Violet
+        "#636BC4",  # Slate Indigo (new)
+        "#3E969B",  # Muted Teal (new)
+        "#4F9768",  # Sage Green
+        "#7D9545",  # Olive Green (new)
+        "#C19138",  # Ochre Gold
+        "#C07242",  # Burnt Orange (new)
+        "#BE524B",  # Muted Red
         "#BA4A78",  # Dusty Magenta
     ]
 
@@ -31,9 +31,9 @@ def setup_plot_style():
             "grid.color": "#9B9B9B",
             "grid.linestyle": "--",
             "grid.alpha": 0.5,
-            # "axes.edgecolor": "#ffffff",
+            "axes.edgecolor": "#000000",
             # Fonts
-            "font.family": "Consolas",
+            "font.family": "Segoe UI",
             "font.size": 12,
             "axes.titlesize": 18,
             "axes.labelsize": 14,
