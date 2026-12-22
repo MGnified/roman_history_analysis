@@ -8,12 +8,12 @@ def setup_plot_style():
     colors = [
         "#447ACB",  # Cerulean Blue
         "#865DBB",  # Muted Violet
-        "#636BC4",  # Slate Indigo (new)
-        "#3E969B",  # Muted Teal (new)
+        "#636BC4",  # Slate Indigo
+        "#3E969B",  # Muted Teal
         "#4F9768",  # Sage Green
-        "#7D9545",  # Olive Green (new)
+        "#7D9545",  # Olive Green
         "#C19138",  # Ochre Gold
-        "#C07242",  # Burnt Orange (new)
+        "#C07242",  # Burnt Orange
         "#BE524B",  # Muted Red
         "#BA4A78",  # Dusty Magenta
     ]
